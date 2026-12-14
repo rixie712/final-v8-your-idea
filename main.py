@@ -8,8 +8,12 @@ LINE = (
 )
 
 
+GATE = 200  # competition character limit; the unsent reply must fit
+
+
 def entry_line():
     """Return the one line, exactly as it goes to the judge."""
+    assert len(LINE) <= GATE, f"line is {len(LINE)} chars, gate is {GATE}"
     return LINE
 
 
