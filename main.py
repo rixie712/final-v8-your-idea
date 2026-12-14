@@ -1,9 +1,10 @@
 import os
 
-# First draft of the line.
+# Second pass: tightening the wording.
 LINE = (
-    "Per your late-night quick question, I renamed the final file "
-    "again."
+    "Per your 11:47 p.m. 'quick question,' I have renamed "
+    "final_v7_REAL to final_v8_YOUR_IDEA and attached my "
+    "resignation as a footnote, honestly."
 )
 
 
