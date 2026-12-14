@@ -30,5 +30,10 @@ def send_to_judge() -> None:
     print(draft())
 
 
+def draft_length() -> int:
+    """Report how much of the gate the unsent reply actually uses."""
+    return len(draft())
+
+
 if __name__ == "__main__":
     send_to_judge()
