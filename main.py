@@ -1,10 +1,10 @@
 import os
 
-# Second pass: tightening the wording.
+# The reply typed at 11:47 p.m. and, wisely, never sent.
 LINE = (
     "Per your 11:47 p.m. 'quick question,' I have renamed "
     "final_v7_REAL to final_v8_YOUR_IDEA and attached my "
-    "resignation as a footnote, honestly."
+    "resignation as a footnote."
 )
 
 
